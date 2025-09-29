@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мои заметки</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="wrapper">
+        <aside class="sidebar">
+            <header class="sidebar__header">
+                <h1 class="sidebar__title">Мои Заметки</h1>
+                <button class="sidebar__action">Новая Заметка</button>
+            </header>
+            <nav class="sidebar__tags">
+                <h2 class="sidebar__tags-title">Теги</h2>
+                <ul class="sidebar__tag-list">
+                    <li class="sidebar__tag-item active">Все</li>
+                    <li class="sidebar__tag-item">Идеи</li>
+                    <li class="sidebar__tag-item">Личное</li>
+                    <li class="sidebar__tag-item">Работа</li>
+                    <li class="sidebar__tag-item">Список покупок</li>
+                </ul>
+            </nav>
+        </aside>
+        <main class="content">
+            <form class="search">
+                <input class="search__input" type="search" placeholder="Поиск" aria-label="Поиск">
+                <button class="search__button" type="submit" aria-label="Найти">
+                    <svg viewBox="0 0 24 24" class="search__icon" aria-hidden="true">
+                        <path d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 1 0-.71.71l.27.28v.79l4.5 4.49 1.49-1.49L15.5 14zm-6 0a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9z" />
+                    </svg>
+                </button>
+            </form>
+            <section class="notes">
+                <article class="note">
+                    <div class="note__info">
+                        <h3 class="note__title">Сдать отчет</h3>
+                        <time class="note__date" datetime="2024-07-23">23 Июля 2024</time>
+                    </div>
+                    <span class="note__tag">Работа</span>
+                </article>
+                <article class="note">
+                    <div class="note__info">
+                        <h3 class="note__title">Сдать отчет</h3>
+                        <time class="note__date" datetime="2024-07-23">23 Июля 2024</time>
+                    </div>
+                    <span class="note__tag">Работа</span>
+                </article>
+                <article class="note">
+                    <div class="note__info">
+                        <h3 class="note__title">Сдать отчет</h3>
+                        <time class="note__date" datetime="2024-07-23">23 Июля 2024</time>
+                    </div>
+                    <span class="note__tag">Работа</span>
+                </article>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

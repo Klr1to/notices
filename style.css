@@ -1,0 +1,232 @@
+:root {
+    color-scheme: light;
+    font-family: "Inter", "Segoe UI", sans-serif;
+    background-color: #f1f3f6;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 74px 0;
+    background: #f1f3f6;
+}
+
+.wrapper {
+    width: 1000px;
+    height: 932px;
+    display: flex;
+    gap: 32px;
+    padding: 40px 48px;
+    border-radius: 26px;
+    border: 1px solid #e2e4ea;
+    background: #ffffff;
+    box-shadow: 0 16px 40px rgba(15, 26, 54, 0.08);
+    opacity: 1;
+}
+
+.sidebar {
+    width: 252px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    border-right: 1px solid #ebeef4;
+    padding-right: 24px;
+}
+
+.sidebar__header {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.sidebar__title {
+    margin: 0;
+    font-size: 32px;
+    font-weight: 700;
+    color: #202533;
+}
+
+.sidebar__action {
+    appearance: none;
+    border: none;
+    border-radius: 12px;
+    padding: 14px 18px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #ffffff;
+    background: linear-gradient(135deg, #4285f4, #2a6af1);
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.sidebar__action:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 8px 16px rgba(66, 133, 244, 0.3);
+}
+
+.sidebar__tags {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.sidebar__tags-title {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+    color: #9aa3b7;
+}
+
+.sidebar__tag-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.sidebar__tag-item {
+    padding: 12px 16px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #434a5c;
+    cursor: pointer;
+    transition: background 0.15s ease, color 0.15s ease;
+}
+
+.sidebar__tag-item.active,
+.sidebar__tag-item:hover {
+    background: #f1f4fb;
+    color: #2a6af1;
+}
+
+.content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    padding: 0 4px;
+    border-radius: 16px;
+    background: #f7f9fc;
+    border: 1px solid #e4e6ed;
+}
+
+.search__input {
+    flex: 1;
+    border: none;
+    background: transparent;
+    padding: 16px 20px;
+    font-size: 16px;
+    color: #202533;
+}
+
+.search__input::placeholder {
+    color: #a0a7b6;
+}
+
+.search__input:focus {
+    outline: none;
+}
+
+.search__button {
+    width: 48px;
+    height: 48px;
+    border: none;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #62b6ff, #1f7bff);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.search__button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 8px 16px rgba(31, 123, 255, 0.35);
+}
+
+.search__icon {
+    width: 20px;
+    height: 20px;
+    fill: #ffffff;
+}
+
+.notes {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.note {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 24px;
+    border-radius: 18px;
+    background: #ffffff;
+    box-shadow: 0 12px 24px rgba(18, 28, 45, 0.06);
+    border: 1px solid #eff1f5;
+}
+
+.note__info {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.note__title {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 700;
+    color: #202533;
+}
+
+.note__date {
+    font-size: 15px;
+    color: #9aa3b7;
+}
+
+.note__tag {
+    align-self: flex-start;
+    padding: 8px 16px;
+    border-radius: 999px;
+    background: #f1f4fb;
+    color: #2a6af1;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+@media (max-width: 1060px) {
+    body {
+        padding: 32px 16px;
+    }
+
+    .wrapper {
+        width: 100%;
+        height: auto;
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .sidebar {
+        width: 100%;
+        border-right: none;
+        border-bottom: 1px solid #ebeef4;
+        padding: 0 0 24px;
+    }
+}
