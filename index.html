@@ -11,52 +11,52 @@
         <aside class="sidebar">
             <header class="sidebar__header">
                 <h1 class="sidebar__title">Мои Заметки</h1>
-                <button class="sidebar__action">Новая Заметка</button>
+                <button class="sidebar__action" type="button" id="new-note-button">Новая Заметка</button>
             </header>
             <nav class="sidebar__tags">
                 <h2 class="sidebar__tags-title">Теги</h2>
-                <ul class="sidebar__tag-list">
+                <ul class="sidebar__tag-list" id="tag-list">
                     <li class="sidebar__tag-item active">Все</li>
-                    <li class="sidebar__tag-item">Идеи</li>
-                    <li class="sidebar__tag-item">Личное</li>
-                    <li class="sidebar__tag-item">Работа</li>
-                    <li class="sidebar__tag-item">Список покупок</li>
                 </ul>
             </nav>
         </aside>
         <main class="content">
             <form class="search">
-                <input class="search__input" type="search" placeholder="Поиск" aria-label="Поиск">
-                <button class="search__button" type="submit" aria-label="Найти">
+                <input class="search__input" type="search" id="search__text" placeholder="Поиск" aria-label="Поиск">
+                <!-- <button class="search__button" type='button' aria-label="Найти">
                     <svg viewBox="0 0 24 24" class="search__icon" aria-hidden="true">
                         <path d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 1 0-.71.71l.27.28v.79l4.5 4.49 1.49-1.49L15.5 14zm-6 0a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9z" />
                     </svg>
-                </button>
+                </button> -->
             </form>
-            <section class="notes">
-                <article class="note">
-                    <div class="note__info">
-                        <h3 class="note__title">Сдать отчет</h3>
-                        <time class="note__date" datetime="2024-07-23">23 Июля 2024</time>
-                    </div>
-                    <span class="note__tag">Работа</span>
-                </article>
-                <article class="note">
-                    <div class="note__info">
-                        <h3 class="note__title">Сдать отчет</h3>
-                        <time class="note__date" datetime="2024-07-23">23 Июля 2024</time>
-                    </div>
-                    <span class="note__tag">Работа</span>
-                </article>
-                <article class="note">
-                    <div class="note__info">
-                        <h3 class="note__title">Сдать отчет</h3>
-                        <time class="note__date" datetime="2024-07-23">23 Июля 2024</time>
-                    </div>
-                    <span class="note__tag">Работа</span>
-                </article>
+            <section class="notes" id="notes">
             </section>
         </main>
     </div>
+
+    <div class="modal" id="note-modal" aria-hidden="true">
+        <div class="modal__backdrop" data-modal-dismiss></div>
+        <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="note-modal-title">
+            <form class="modal__form" id="note-form">
+                <h2 class="modal__title" id="note-modal-title">Новая заметка</h2>
+                <label class="modal__field">
+                    <span class="modal__label-text">Заголовок</span>
+                    <input class="modal__input" type="text" id="note-title" name="title" required maxlength="120" placeholder="Введите заголовок">
+                </label>
+                <label class="modal__field">
+                    <span class="modal__label-text">Тег</span>
+                    <select class="modal__select" id="note-tag" name="tag" required>
+                    </select>
+                </label>
+                <div class="modal__actions">
+                    <button class="modal__button modal__button--danger" type="button" id="note-delete" hidden>Удалить</button>
+                    <button class="modal__button modal__button--primary" type="submit">Создать</button>
+                    <button class="modal__button modal__button--secondary" type="button" id="note-cancel">Отмена</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
 </body>
 </html>
