@@ -23,29 +23,27 @@ body {
     height: 932px;
     display: flex;
     gap: 0;
-    padding: 40px 48px;
+    /* padding: 40px 48px; */
     border-radius: 26px;
-    border: 1px solid #e2e4ea;
-    background: linear-gradient(
+    /* border: 1px solid #e2e4ea; */
+    /* background: linear-gradient(
         to right,
-        #fcfbfc 0,
-        #fcfbfc calc(48px + 252px + 24px),
-        #f0f0f0 calc(48px + 252px + 24px),
-        #f0f0f0 calc(48px + 252px + 25px),
-        #ffffff calc(48px + 252px + 25px),
-        #ffffff 100%
-    );
+        #fcfbfc 0 300px
+    ); */
     box-shadow: 0 16px 40px rgba(15, 26, 54, 0.08);
-    opacity: 1;
+    /* opacity: 1; */
 }
 
 .sidebar {
-    width: 252px;
+    width: 370px;
     display: flex;
     flex-direction: column;
     gap: 32px;
-    padding-right: 24px;
+    /* padding-right: 24px; */
+    padding: 40px 30px 40px 30px;
     border-right: 1px solid #f0f0f0;
+    background-color: #FCFBFC;
+    border-radius: 26px 0 0 26px;
 }
 
 .sidebar__header {
@@ -55,21 +53,23 @@ body {
 }
 
 .sidebar__title {
+    align-self: center;
     margin: 0;
-    font-size: 32px;
+    font-size: 40px;
     font-weight: 700;
-    color: #202533;
+    color: #000000;
 }
 
 .sidebar__action {
     appearance: none;
     border: none;
-    border-radius: 12px;
+    border-radius: 10px;
     padding: 14px 18px;
-    font-size: 16px;
-    font-weight: 600;
+    /* margin: 53px 30px; */
+    font-size: 25px;
+    font-weight: 500;
     color: #ffffff;
-    background: linear-gradient(135deg, #4285f4, #2a6af1);
+    background: #4499FF;
     cursor: pointer;
     transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
@@ -87,9 +87,9 @@ body {
 
 .sidebar__tags-title {
     margin: 0;
-    font-size: 18px;
-    font-weight: 600;
-    color: #9aa3b7;
+    font-size: 30px;
+    font-weight: 500;
+    color: #74777B;
 }
 
 .sidebar__tag-list {
@@ -122,7 +122,8 @@ body {
     display: flex;
     flex-direction: column;
     gap: 32px;
-    padding-left: 29px;
+    padding: 36px 28px;
+    border-radius: 0 26px 26px 0;
     background: #ffffff;
 }
 
@@ -238,7 +239,7 @@ body {
     padding: 8px 16px;
     border-radius: 999px;
     background: #f1f4fb;
-    color: #2a6af1;
+    color: #6f6f6f;
     font-size: 15px;
     font-weight: 600;
 }

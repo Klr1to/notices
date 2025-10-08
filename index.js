@@ -17,9 +17,9 @@ const NOTES_STORAGE_KEY = 'notices.notes';
 const TAGS_STORAGE_KEY = 'notices.tags';
 
 const DEFAULT_TAGS = [
-    { id: 1, title: 'Работа', color: '#ffe4e8' },
-    { id: 2, title: 'Учеба', color: '#e6f9e4' },
-    { id: 3, title: 'Личное', color: '#eae6ff' },
+    { id: 1, title: 'Работа', color: '#F5F7F7' },
+    { id: 2, title: 'Учеба', color: '#F5F7F7' },
+    { id: 3, title: 'Личное', color: '#F5F7F7' },
 ];
 
 let notes = [];
@@ -40,10 +40,6 @@ function getDefaultNotes() {
 
     return [
         { id: baseTimestamp, title: 'Доделать заметки', tagId: 1, date: dateLabel },
-        { id: baseTimestamp + 1, title: 'боба', tagId: 1, date: dateLabel },
-        { id: baseTimestamp + 2, title: 'биба', tagId: 1, date: dateLabel },
-        { id: baseTimestamp + 3, title: 'биби', tagId: 3, date: dateLabel },
-        { id: baseTimestamp + 4, title: 'бобо', tagId: 2, date: dateLabel },
     ];
 }
 
